@@ -1,0 +1,74 @@
+{
+  "population_size": 5012,
+  "population_amount": 12251944.9,
+  "confidence": 0.95,
+  "tolerable_rate": 0.05,
+  "expected_rate": 0.01,
+  "sample_size_random": 93,
+  "key_items": 23,
+  "key_item_threshold": 25000,
+  "random_items_with_deviation": 1,
+  "sample_deviation_rate": 0.010752688172043012,
+  "upper_deviation_limit": 0.0499939783879883,
+  "conclusion": "Control operating effectively",
+  "population_items_with_any_exception": 66,
+  "per_rule": [
+    {
+      "rule": "R1",
+      "name": "Missing approval",
+      "sample_exceptions": 1,
+      "population_exceptions": 12,
+      "population_amount": 19974.5
+    },
+    {
+      "rule": "R2",
+      "name": "Approver over authority limit",
+      "sample_exceptions": 0,
+      "population_exceptions": 9,
+      "population_amount": 148208.47
+    },
+    {
+      "rule": "R3",
+      "name": "Self-approval",
+      "sample_exceptions": 0,
+      "population_exceptions": 6,
+      "population_amount": 10917.65
+    },
+    {
+      "rule": "R4",
+      "name": "Duplicate invoice",
+      "sample_exceptions": 0,
+      "population_exceptions": 8,
+      "population_amount": 28892.05
+    },
+    {
+      "rule": "R5",
+      "name": "Inactive or unknown vendor",
+      "sample_exceptions": 0,
+      "population_exceptions": 5,
+      "population_amount": 9770.25
+    },
+    {
+      "rule": "R6",
+      "name": "Weekend posting",
+      "sample_exceptions": 0,
+      "population_exceptions": 7,
+      "population_amount": 19807.77
+    },
+    {
+      "rule": "R7",
+      "name": "Possible split purchase",
+      "sample_exceptions": 0,
+      "population_exceptions": 10,
+      "population_amount": 44517.0
+    },
+    {
+      "rule": "R8",
+      "name": "Invoice exceeds PO",
+      "sample_exceptions": 0,
+      "population_exceptions": 10,
+      "population_amount": 9344.01
+    }
+  ],
+  "seed": 42
+}

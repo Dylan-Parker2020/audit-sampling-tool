@@ -1,0 +1,66 @@
+txn_id,rule,note
+T02101,R1,approval field blank
+T02932,R1,approval field blank
+T04675,R1,approval field blank
+T03904,R1,approval field blank
+T01838,R1,approval field blank
+T04190,R1,approval field blank
+T02238,R1,approval field blank
+T00862,R1,approval field blank
+T01549,R1,approval field blank
+T03832,R1,approval field blank
+T01382,R1,approval field blank
+T00378,R1,approval field blank
+T00237,R2,"approved above $5,000 limit"
+T00050,R2,"approved above $5,000 limit"
+T03479,R2,"approved above $5,000 limit"
+T00915,R2,"approved above $5,000 limit"
+T02037,R2,"approved above $5,000 limit"
+T03764,R2,"approved above $5,000 limit"
+T04271,R2,"approved above $5,000 limit"
+T03100,R2,"approved above $5,000 limit"
+T04786,R2,"approved above $5,000 limit"
+T02694,R3,entered and approved by same person
+T01418,R3,entered and approved by same person
+T00985,R3,entered and approved by same person
+T02265,R3,entered and approved by same person
+T01338,R3,entered and approved by same person
+T01271,R3,entered and approved by same person
+T05001,R4,duplicate of T00971
+T05002,R4,duplicate of T04859
+T05003,R4,duplicate of T04624
+T05004,R4,duplicate of T02780
+T05005,R4,duplicate of T00088
+T05006,R4,duplicate of T04590
+T05007,R4,duplicate of T02381
+T05008,R4,duplicate of T00767
+T04774,R5,vendor inactive or not in master
+T00063,R5,vendor inactive or not in master
+T03870,R5,vendor inactive or not in master
+T01305,R5,vendor inactive or not in master
+T03176,R5,vendor inactive or not in master
+T01056,R6,posted on a Saturday
+T01208,R6,posted on a Saturday
+T02228,R6,posted on a Saturday
+T03486,R6,posted on a Saturday
+T02832,R6,posted on a Saturday
+T03318,R6,posted on a Saturday
+T02398,R6,posted on a Saturday
+T02613,R7,split purchase pair
+T05009,R7,split purchase pair
+T01357,R7,split purchase pair
+T05010,R7,split purchase pair
+T00128,R7,split purchase pair
+T05011,R7,split purchase pair
+T02365,R7,split purchase pair
+T05012,R7,split purchase pair
+T02909,R8,invoice above PO tolerance
+T03712,R8,invoice above PO tolerance
+T02867,R8,invoice above PO tolerance
+T00141,R8,invoice above PO tolerance
+T02465,R8,invoice above PO tolerance
+T01121,R8,invoice above PO tolerance
+T02090,R8,invoice above PO tolerance
+T01148,R8,invoice above PO tolerance
+T03154,R8,invoice above PO tolerance
+T03327,R8,invoice above PO tolerance
